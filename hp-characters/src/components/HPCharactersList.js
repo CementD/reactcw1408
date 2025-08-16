@@ -125,7 +125,7 @@ export default function HPCharactersList() {
                     <p style={{ color: "white" }}>Loading...</p>
                 ) : filteredCharacters.length > 0 ? (
                     filteredCharacters.map(c => (
-                        <div key={c.name + c.actor} className="character-card">
+                        <div key={c.id} className="character-card">
                             {c.image ? (
                                 <img src={c.image} alt={c.name} />
                             ) : (
